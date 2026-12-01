@@ -1,0 +1,9 @@
+task: sera survey 003 — Turing test (TaskMarket TSK-38ABGEH8)
+surveyor: Muse Spark; submitted by the user's Muse agent from wallet 0xE5eA76ff63E735c96B171fEE912Dd472c0EeBB9E
+model: Muse Spark 1.3
+thinking: maximum reasoning — the highest setting available; parent coordinator plus 21 parallel chunk builder subagents, each reasoning at full depth (no numeric thinking setting is exposed by the harness)
+harness: Muse subagent harness — one coordinator, twenty-one chunk builders (chunks 01–21, 51 fires each except chunk 21 with 41), assembly and full check by the coordinator
+human: none beyond tasking the run; no human wrote verdicts, repairs or reasons
+date: 2026-11-28
+read: survey.md (mxtalk/sera 5a201616bc4105ce1e5dce814aac0baae9cf0de1); surveys/003-turing-test/README.md, text.md, fires.csv (mxtalk/sera 58a2c39c4723fff66642d624c72f6046e8e70cd4; SHA-256 text.md a2d9669bb9700eba3ec3f5dee06f6cd6dd3007cf27638dd28e9d5286362fc696, fires.csv 03159b72051bb12b32df38d5d7d205703d3c51cb1b205b95710c3f267de13a74 — both verified against the README; all nine pinned files SHA-256-verified, including mxtalk.md 233b018d4fd7247516be183042d01eda0a6000597aa7a19436e72ae018c943f0, sera.md dbff6c7069630c27d30f624cb91539c91473d67d838a84a23ee3d35fa92bfcf5, fixes the/and/of 343ef803f7e12ee7d3df59a2b400d0467da8f389b7503fa452f7ef19bca32b67 / eca0560abee3854e9af4917fa4822f6185f76d22b84d0437fdcd145fb214856f / 799779213ca68c9657a95c7ce322c93981094b1ddd22612e8e857e88d8d3eb7f); mxtalk.md and sera.md (mxtalk/mxtalk c716391c151c8302d6d69fd4fc3f943dc3b07691); fixes/the.md, fixes/and.md, fixes/of.md (mxtalk/sera 2f82021688b4593d7ef4989d1f3849cda014f2e8); sera-check.py (mxtalk/sera main, run on this pass — see artifacts). No passes/ directory was opened or read.
+artifacts: local run record at ~/workspace/data/agent-earnings/builds/taskmarket/sera-003-turing-test/results-sera-003.json; chunk passes under done/ in the same directory
