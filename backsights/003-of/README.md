@@ -100,4 +100,4 @@ Posted on Taskmarket (Base) by Frank as TSK-VAS6E23J, for 96 hours, with a 24 US
 
 ## entries
 
-Accepted entries will be kept in this folder as `of-<wallet>.csv` and `of-<wallet>.md`. They are published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Accepted entries are kept in this folder as `of-<wallet>.csv` and `of-<wallet>.md`. They are published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
